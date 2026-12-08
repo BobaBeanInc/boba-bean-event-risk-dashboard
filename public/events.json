@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:03:17.072Z",
+  "updatedAt": "2026-12-08T21:17:33.121Z",
   "timezone": "America/New_York",
   "summary": {
     "todayRisk": "High",
@@ -15,7 +15,7 @@
       "name": "Downtown Concord",
       "url": "https://downtownconcordnc.com/event-calendar/",
       "status": "OK",
-      "lastChecked": "2026-12-08T07:03:04.359Z",
+      "lastChecked": "2026-12-08T21:17:18.968Z",
       "candidateCount": 5,
       "error": null
     },
@@ -23,7 +23,7 @@
       "name": "City of Kannapolis Calendar",
       "url": "https://www.kannapolisnc.gov/Community/Calendar",
       "status": "OK",
-      "lastChecked": "2026-12-08T07:03:04.998Z",
+      "lastChecked": "2026-12-08T21:17:19.754Z",
       "candidateCount": 11,
       "error": null
     },
@@ -31,7 +31,7 @@
       "name": "Explore Cabarrus Events",
       "url": "https://www.explorecabarrus.com/events/",
       "status": "OK",
-      "lastChecked": "2026-12-08T07:03:06.102Z",
+      "lastChecked": "2026-12-08T21:17:20.785Z",
       "candidateCount": 2,
       "error": null
     },
@@ -39,7 +39,7 @@
       "name": "Explore Cabarrus Things To Do",
       "url": "https://www.explorecabarrus.com/things-to-do/events-things-to-do/",
       "status": "OK",
-      "lastChecked": "2026-12-08T07:03:06.363Z",
+      "lastChecked": "2026-12-08T21:17:21.438Z",
       "candidateCount": 3,
       "error": null
     },
@@ -47,7 +47,7 @@
       "name": "Cabarrus Arena Events",
       "url": "https://www.cabarrusarena.com/events-tickets/",
       "status": "OK",
-      "lastChecked": "2026-12-08T07:03:06.529Z",
+      "lastChecked": "2026-12-08T21:17:21.642Z",
       "candidateCount": 11,
       "error": null
     },
@@ -55,7 +55,7 @@
       "name": "Kannapolis Cannon Ballers Schedule",
       "url": "https://www.milb.com/kannapolis/schedule",
       "status": "Partial",
-      "lastChecked": "2026-12-08T07:03:07.050Z",
+      "lastChecked": "2026-12-08T21:17:22.830Z",
       "candidateCount": 0,
       "error": "Parser found no event candidates. Site markup may have changed."
     },
@@ -63,7 +63,7 @@
       "name": "Charlotte Motor Speedway",
       "url": "https://www.charlottemotorspeedway.com/events/",
       "status": "Partial",
-      "lastChecked": "2026-12-08T07:03:08.563Z",
+      "lastChecked": "2026-12-08T21:17:24.954Z",
       "candidateCount": 0,
       "error": "Parser found no event candidates. Site markup may have changed."
     },
@@ -71,7 +71,7 @@
       "name": "zMAX Dragway",
       "url": "https://www.charlottemotorspeedway.com/events/zmax-dragway/",
       "status": "Failed",
-      "lastChecked": "2026-12-08T07:03:08.706Z",
+      "lastChecked": "2026-12-08T21:17:25.093Z",
       "candidateCount": 0,
       "error": "HTTP 404 from https://www.charlottemotorspeedway.com/events/zmax-dragway/"
     },
@@ -79,7 +79,7 @@
       "name": "Concord Mills Events",
       "url": "https://www.simon.com/mall/concord-mills/stream/events",
       "status": "OK",
-      "lastChecked": "2026-12-08T07:03:09.546Z",
+      "lastChecked": "2026-12-08T21:17:25.678Z",
       "candidateCount": 25,
       "error": null
     },
@@ -87,7 +87,7 @@
       "name": "Gibson Mill",
       "url": "https://www.gibsonmillnc.com/",
       "status": "Failed",
-      "lastChecked": "2026-12-08T07:03:11.050Z",
+      "lastChecked": "2026-12-08T21:17:26.755Z",
       "candidateCount": 0,
       "error": "getaddrinfo ENOTFOUND www.gibsonmillnc.com"
     },
@@ -95,7 +95,7 @@
       "name": "The Bank Food Hall",
       "url": "https://www.thebankfoodhall.com/",
       "status": "OK",
-      "lastChecked": "2026-12-08T07:03:11.104Z",
+      "lastChecked": "2026-12-08T21:17:26.825Z",
       "candidateCount": 6,
       "error": null
     },
@@ -103,7 +103,7 @@
       "name": "Cabarrus Brewing Company",
       "url": "https://www.cabarrusbrewing.com/events",
       "status": "OK",
-      "lastChecked": "2026-12-08T07:03:11.434Z",
+      "lastChecked": "2026-12-08T21:17:27.193Z",
       "candidateCount": 3,
       "error": null
     },
@@ -111,7 +111,7 @@
       "name": "High Branch Brewing",
       "url": "https://www.highbranchbrewing.com/",
       "status": "OK",
-      "lastChecked": "2026-12-08T07:03:13.219Z",
+      "lastChecked": "2026-12-08T21:17:29.038Z",
       "candidateCount": 8,
       "error": null
     },
@@ -119,23 +119,23 @@
       "name": "City of Concord Parks and Recreation",
       "url": "https://concordnc.gov/Departments/Parks-Recreation/Events",
       "status": "OK",
-      "lastChecked": "2026-12-08T07:03:13.480Z",
+      "lastChecked": "2026-12-08T21:17:29.369Z",
       "candidateCount": 296,
       "error": null
     },
     {
       "name": "Cabarrus Arts Council",
       "url": "https://cabarrusartscouncil.org/events/",
-      "status": "Failed",
-      "lastChecked": "2026-12-08T07:03:14.299Z",
-      "candidateCount": 0,
-      "error": "HTTP 503 from https://cabarrusartscouncil.org/events/"
+      "status": "OK",
+      "lastChecked": "2026-12-08T21:17:29.850Z",
+      "candidateCount": 3,
+      "error": null
     },
     {
       "name": "Cabarrus Chamber",
       "url": "https://cabarrusncchamber.org/events/",
       "status": "OK",
-      "lastChecked": "2026-12-08T07:03:15.619Z",
+      "lastChecked": "2026-12-08T21:17:31.308Z",
       "candidateCount": 10,
       "error": null
     },
@@ -143,7 +143,7 @@
       "name": "Great Wolf Lodge Concord",
       "url": "https://www.greatwolf.com/concord",
       "status": "Partial",
-      "lastChecked": "2026-12-08T07:03:15.758Z",
+      "lastChecked": "2026-12-08T21:17:31.461Z",
       "candidateCount": 0,
       "error": "Parser found no event candidates. Site markup may have changed."
     },
@@ -151,7 +151,7 @@
       "name": "Eventbrite - Concord",
       "url": "https://www.eventbrite.com/d/nc--concord/events/",
       "status": "Failed",
-      "lastChecked": "2026-12-08T07:03:16.003Z",
+      "lastChecked": "2026-12-08T21:17:31.713Z",
       "candidateCount": 0,
       "error": "HTTP 405 from https://www.eventbrite.com/d/nc--concord/events/"
     },
@@ -159,7 +159,7 @@
       "name": "Eventbrite - Kannapolis",
       "url": "https://www.eventbrite.com/d/nc--kannapolis/events/",
       "status": "Failed",
-      "lastChecked": "2026-12-08T07:03:16.140Z",
+      "lastChecked": "2026-12-08T21:17:31.848Z",
       "candidateCount": 0,
       "error": "HTTP 405 from https://www.eventbrite.com/d/nc--kannapolis/events/"
     },
@@ -167,7 +167,7 @@
       "name": "Charlotte on the Cheap",
       "url": "https://www.charlotteonthecheap.com/events/",
       "status": "Failed",
-      "lastChecked": "2026-12-08T07:03:16.148Z",
+      "lastChecked": "2026-12-08T21:17:31.865Z",
       "candidateCount": 0,
       "error": "HTTP 403 from https://www.charlotteonthecheap.com/events/"
     },
@@ -175,7 +175,7 @@
       "name": "Visit Lake Norman Events",
       "url": "https://www.visitlakenorman.org/events/",
       "status": "OK",
-      "lastChecked": "2026-12-08T07:03:16.376Z",
+      "lastChecked": "2026-12-08T21:17:32.114Z",
       "candidateCount": 4,
       "error": null
     },
@@ -183,7 +183,7 @@
       "name": "Charlottes Got A Lot",
       "url": "https://www.charlottesgotalot.com/events",
       "status": "OK",
-      "lastChecked": "2026-12-08T07:03:16.773Z",
+      "lastChecked": "2026-12-08T21:17:32.645Z",
       "candidateCount": 4,
       "error": null
     }
@@ -332,6 +332,29 @@
       "suggestedAction": "Manual review needed before making staffing or promo decisions."
     },
     {
+      "id": "02f828bd6c96",
+      "title": "On Stage at the Davis Presents: Jim Avett and Friends",
+      "date": "2026-12-11",
+      "startTime": "19:30",
+      "endTime": null,
+      "venue": "Cabarrus Arts Council",
+      "city": "Concord",
+      "distanceMiles": 4,
+      "description": "Featured December 11 @ 7:30 pm Davis Theatre 65 Union St S, Concord, NC, United States Born in March of 1947 in central North Carolina Jim Avett learned early the educational and entertainment value of storytelling. Surrounded and encouraged by parents, relatives, neighbors who were supportive in al",
+      "source": "Cabarrus Arts Council",
+      "sourceUrl": "https://cabarrusartscouncil.org/events/",
+      "eventUrl": "https://cabarrusartscouncil.org/event/on-stage-at-the-davis-presents-jim-avett-and-friends/",
+      "tags": [],
+      "confidence": "medium",
+      "needsReview": false,
+      "sourceWeight": 7,
+      "score": 55,
+      "riskLabel": "Moderate",
+      "impactType": "Diversion Risk",
+      "whyItMatters": "This event overlaps the 5–9 PM window when Boba Bean sees evening traffic. Location: nearby (4 miles away).",
+      "suggestedAction": "Watch staffing. Consider a soft social post to stay top-of-mind during the event window."
+    },
+    {
       "id": "844916960497",
       "title": "Dec 11",
       "date": "2026-12-11",
@@ -405,6 +428,29 @@
       "impactType": "Mixed",
       "whyItMatters": "Details need manual review before acting on this. Time note: time unclear. Location: nearby (7 miles away). Free admission may pull casual walk-in traffic. Confidence is low — this event may not be current or accurate.",
       "suggestedAction": "Manual review needed before making staffing or promo decisions."
+    },
+    {
+      "id": "80efc58f4353",
+      "title": "Anyone Can Paint! Relaxed Social Paint Nite",
+      "date": "2026-12-12",
+      "startTime": "17:00",
+      "endTime": null,
+      "venue": "Cabarrus Arts Council",
+      "city": "Concord",
+      "distanceMiles": 4,
+      "description": "December 12 @ 5:00 pm Clearwater Arts Center & Studios 223 Crowell Drive NW, Concord, NC, United States Unwind, get creative, and enjoy a relaxed, social painting experience—no prior art experience required! This course invites adults of all skill levels to explore acrylic painting through guided, s",
+      "source": "Cabarrus Arts Council",
+      "sourceUrl": "https://cabarrusartscouncil.org/events/",
+      "eventUrl": "https://cabarrusartscouncil.org/event/anyone-can-paint-relaxed-social-paint-nite-2/",
+      "tags": [],
+      "confidence": "medium",
+      "needsReview": false,
+      "sourceWeight": 7,
+      "score": 55,
+      "riskLabel": "Moderate",
+      "impactType": "Diversion Risk",
+      "whyItMatters": "This event overlaps the 5–9 PM window when Boba Bean sees evening traffic. Location: nearby (4 miles away).",
+      "suggestedAction": "Watch staffing. Consider a soft social post to stay top-of-mind during the event window."
     },
     {
       "id": "62f98078b716",
@@ -543,6 +589,31 @@
       "impactType": "Low Relevance",
       "whyItMatters": "Details need manual review before acting on this. Time note: time unclear. Location: farther away (25 miles). Confidence is low — this event may not be current or accurate.",
       "suggestedAction": "Manual review needed before making staffing or promo decisions."
+    },
+    {
+      "id": "9f1a5d1574e9",
+      "title": "Art on the Go: Ceramic Ornaments",
+      "date": "2026-12-14",
+      "startTime": "17:30",
+      "endTime": null,
+      "venue": "Cabarrus Arts Council",
+      "city": "Concord",
+      "distanceMiles": 4,
+      "description": "Featured December 14 @ 5:30 pm Harrisburg Library 201 Sims Pkwy, Harrisburg, United States Adults only! Get crafty with clay as we make ornaments together to spread holiday cheer. Participants will be provided with air-dry clay and materials to make their own creations using basic hand-building tech",
+      "source": "Cabarrus Arts Council",
+      "sourceUrl": "https://cabarrusartscouncil.org/events/",
+      "eventUrl": "https://cabarrusartscouncil.org/event/art-on-the-go-ceramic-ornaments-4/",
+      "tags": [
+        "21+"
+      ],
+      "confidence": "medium",
+      "needsReview": false,
+      "sourceWeight": 7,
+      "score": 62,
+      "riskLabel": "Moderate",
+      "impactType": "Diversion Risk",
+      "whyItMatters": "This event overlaps the 5–9 PM window when Boba Bean sees evening traffic. Location: nearby (4 miles away).",
+      "suggestedAction": "Watch staffing, but this likely affects adults more than families. Limited action needed."
     },
     {
       "id": "709ba72eacfa",
